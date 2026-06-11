@@ -1,10 +1,6 @@
 import random
 
-numbers = []
+quantity = 10
 
-for _ in range(100):
-    x = random.randint(10, 99)
-    if x % 2 == 1:
-        numbers.append(x)
-
-print(numbers)
+random_list = [random.randint(5 , 49) * 2 + 1 for _ in range(quantity) ]
+print(random_list)
